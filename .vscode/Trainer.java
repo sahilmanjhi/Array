@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Class {
+public class Trainer {
 
     public static void main(String[] args) {
 
